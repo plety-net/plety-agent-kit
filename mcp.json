@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "plety-guides": {
+      "type": "streamable-http",
+      "url": "https://plety.net/mcp"
+    },
+    "plety-actions": {
+      "type": "streamable-http",
+      "url": "https://plety.net/mcp/actions"
+    }
+  }
+}

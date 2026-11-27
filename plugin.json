@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "plety",
+  "version": "1.0.0",
+  "description": "Plety for AI agents: skills and MCP servers to search Plety's guides on licensing UK company records to AI buyers, and to send Plety an enquiry or call request.",
+  "author": {
+    "name": "Plety Limited",
+    "email": "partnerships@plety.net",
+    "url": "https://plety.net/about"
+  },
+  "homepage": "https://plety.net/about/developers",
+  "repository": "https://github.com/plety-net/plety-agent-kit",
+  "license": "MIT",
+  "keywords": [
+    "plety",
+    "ai training data",
+    "data licensing",
+    "uk insolvency",
+    "mcp",
+    "agent skills"
+  ]
+}

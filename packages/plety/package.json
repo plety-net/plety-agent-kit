@@ -1,0 +1,49 @@
+{
+  "name": "plety",
+  "description": "Official client and CLI for the Plety API: search and read Plety's public guides on licensing UK company records to AI buyers. Read-only, no key.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Plety Limited (UK company 17598186)",
+  "homepage": "https://plety.net/about/api",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/plety-net/plety-agent-kit.git",
+    "directory": "packages/plety"
+  },
+  "bugs": {
+    "url": "https://github.com/plety-net/plety-agent-kit/issues",
+    "email": "partnerships@plety.net"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "bin": {
+    "plety": "bin/plety.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "plety",
+    "api",
+    "sdk",
+    "cli",
+    "ai-training-data",
+    "data-licensing",
+    "uk",
+    "insolvency"
+  ]
+}

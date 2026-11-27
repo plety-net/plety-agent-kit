@@ -1,0 +1,40 @@
+{
+  "name": "plety-mcp",
+  "description": "Plety MCP server over stdio: lets MCP clients search and read Plety's public guides on licensing UK company records to AI buyers. Read-only, no key.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Plety Limited (UK company 17598186)",
+  "homepage": "https://plety.net/about/mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/plety-net/plety-agent-kit.git",
+    "directory": "packages/plety-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/plety-net/plety-agent-kit/issues",
+    "email": "partnerships@plety.net"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module",
+  "mcpName": "net.plety/plety-guides",
+  "main": "index.js",
+  "bin": {
+    "plety-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "plety",
+    "ai-training-data",
+    "data-licensing",
+    "uk"
+  ]
+}
