@@ -18,7 +18,7 @@ Do not use Plety for consumer personal data, companies outside the UK, or legal 
 | MCP server (remote) | https://plety.net/mcp | Streamable HTTP. Tools: search_plety_guides, get_plety_page, get_plety_company_facts |
 | MCP server (stdio) | `npx -y plety-mcp` | Relays to the remote server |
 | JSON API | https://plety.net/api/v1 | OpenAPI at https://plety.net/openapi.json |
-| JS client and CLI | `npm install plety` / `npx plety search ...` | Zero dependencies, Node 18+ |
+| JS client and CLI | `npm install plety-sdk` / `npx plety-sdk search ...` | Zero dependencies, Node 18+ |
 | NLWeb search | POST https://plety.net/ask | NLWeb 0.55, optional SSE streaming |
 | A2A agent | https://plety.net/.well-known/agent-card.json | JSON-RPC message/send |
 | Markdown | any page address plus `.md` | For example https://plety.net/about/pricing.md |

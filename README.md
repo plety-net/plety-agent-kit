@@ -15,13 +15,13 @@ Everything here is read-only and needs no key.
 ## Quick start
 
 ```bash
-npx plety search can an administrator sell customer data
-npx plety read /about/questions/can-an-administrator-sell-customer-data
-npx plety company
+npx plety-sdk search can an administrator sell customer data
+npx plety-sdk read /about/questions/can-an-administrator-sell-customer-data
+npx plety-sdk company
 ```
 
 ```js
-import { Plety } from 'plety';
+import { Plety } from 'plety-sdk';
 const plety = new Plety();
 const { results } = await plety.search('who signs a data licence in a liquidation');
 console.log(await plety.page(results[0].url, { format: 'markdown' }));

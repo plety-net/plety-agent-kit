@@ -1,5 +1,5 @@
 {
-  "name": "plety",
+  "name": "plety-sdk",
   "description": "Official client and CLI for the Plety API: search and read Plety's public guides on licensing UK company records to AI buyers. Read-only, no key.",
   "version": "1.0.0",
   "license": "MIT",
@@ -37,13 +37,15 @@
     "LICENSE"
   ],
   "keywords": [
-    "plety",
-    "api",
-    "sdk",
-    "cli",
     "ai-training-data",
+    "api",
+    "cli",
     "data-licensing",
-    "uk",
-    "insolvency"
+    "insolvency",
+    "plety",
+    "plety-cli",
+    "plety-sdk",
+    "sdk",
+    "uk"
   ]
 }

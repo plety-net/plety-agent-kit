@@ -14,7 +14,7 @@ echo.
 echo Step 3 of 3: publishing plety-mcp ...
 call npm publish --access public || goto :fail
 echo.
-echo Done: https://www.npmjs.com/package/plety and https://www.npmjs.com/package/plety-mcp
+echo Done: https://www.npmjs.com/package/plety-sdk and https://www.npmjs.com/package/plety-mcp
 pause
 exit /b 0
 :fail

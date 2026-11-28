@@ -3,15 +3,15 @@
 Official JavaScript client and CLI for the Plety API: search and read Plety's public guides on licensing UK company records to AI buyers. Read-only, no key, zero dependencies, Node 18 or later.
 
 ```bash
-npm install plety
-npx plety search who signs a data licence in a liquidation
-npx plety read /about/pricing
-npx plety pages --section insolvency
-npx plety company --json
+npm install plety-sdk
+npx plety-sdk search who signs a data licence in a liquidation
+npx plety-sdk read /about/pricing
+npx plety-sdk pages --section insolvency
+npx plety-sdk company --json
 ```
 
 ```js
-import { Plety } from 'plety';
+import { Plety } from 'plety-sdk';
 const plety = new Plety();
 const { results } = await plety.search('can an administrator sell customer data', { limit: 3 });
 const md = await plety.page(results[0].url, { format: 'markdown' });
