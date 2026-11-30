@@ -43,6 +43,8 @@ or run it locally over stdio:
 
 - API reference: https://plety.net/about/api (OpenAPI: https://plety.net/openapi.json)
 - MCP server: https://plety.net/about/mcp-server
+- Plety JavaScript SDK: https://plety.net/about/sdk (npm package plety-sdk)
+- Plety CLI: https://plety.net/about/cli (npx plety-sdk)
 - Developers overview: https://plety.net/about/developers
 - For AI assistants: https://plety.net/about/agents and https://plety.net/llms.txt
 

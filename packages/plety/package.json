@@ -1,10 +1,10 @@
 {
   "name": "plety-sdk",
   "description": "Official client and CLI for the Plety API: search and read Plety's public guides on licensing UK company records to AI buyers. Read-only, no key.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "author": "Plety Limited (UK company 17598186)",
-  "homepage": "https://plety.net/about/api",
+  "homepage": "https://plety.net/about/sdk",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/plety-net/plety-agent-kit.git",
