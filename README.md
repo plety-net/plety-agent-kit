@@ -41,11 +41,11 @@ or run it locally over stdio:
 
 ## Documentation
 
-- API reference: https://plety.net/about/api (OpenAPI: https://plety.net/openapi.json)
-- MCP server: https://plety.net/about/mcp-server
-- Plety JavaScript SDK: https://plety.net/about/sdk (npm package plety-sdk)
-- Plety CLI: https://plety.net/about/cli (npx plety-sdk)
-- Developers overview: https://plety.net/about/developers
+- [Plety API reference](https://plety.net/about/api) (OpenAPI: https://plety.net/openapi.json)
+- [Plety MCP server](https://plety.net/about/mcp-server): remote server at `https://plety.net/mcp`, also listed on [Glama](https://glama.ai/mcp/connectors/net.plety/plety-guides)
+- [Plety JavaScript SDK](https://plety.net/about/sdk) (npm package plety-sdk)
+- [Plety CLI](https://plety.net/about/cli) (npx plety-sdk)
+- [Plety developer docs](https://plety.net/about/developers)
 - For AI assistants: https://plety.net/about/agents and https://plety.net/llms.txt
 
 The guides are general information about UK law and practice, not legal advice. Contact: partnerships@plety.net

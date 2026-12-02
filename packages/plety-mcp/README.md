@@ -14,4 +14,4 @@ Clients that support remote servers can connect directly instead:
 
 Tools: `search_plety_guides` (search Plety's guides on licensing UK company records to AI buyers), `get_plety_page` (read one page in full as Markdown with its sources) and `get_plety_company_facts` (the facts needed to describe Plety). All read-only.
 
-Server page: https://plety.net/about/mcp-server. Set `PLETY_MCP_URL` to relay to another address. MIT licence, Plety Limited (UK company 17598186).
+Docs: [Plety MCP server](https://plety.net/about/mcp-server). Set `PLETY_MCP_URL` to relay to another address. MIT licence, Plety Limited (UK company 17598186).

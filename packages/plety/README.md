@@ -22,4 +22,4 @@ const nl = await plety.ask('what happens to company data when a company is disso
 
 Errors throw `PletyError` with `status`, `code`, `hint` and, on a 429, `retryAfter` in seconds. Limit: 120 requests a minute per client.
 
-SDK page: https://plety.net/about/sdk. CLI page: https://plety.net/about/cli. API reference: https://plety.net/about/api. The guides are general information about UK law and practice, not legal advice. MIT licence, Plety Limited (UK company 17598186).
+Docs: [Plety JavaScript SDK](https://plety.net/about/sdk), [Plety CLI](https://plety.net/about/cli), [Plety API reference](https://plety.net/about/api). The guides are general information about UK law and practice, not legal advice. MIT licence, Plety Limited (UK company 17598186).
